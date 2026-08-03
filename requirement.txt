@@ -1,0 +1,6 @@
+mediapipe>=1.0.0
+opencv-python>=4.5.0
+Pillow>=8.0.0
+win10toast>=0.9
+plyer>=2.0
+numpy>=1.19.0
